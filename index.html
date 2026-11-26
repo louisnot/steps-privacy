@@ -25,10 +25,13 @@
 <body>
 
   <h1>MOVE FAT POTATO — Privacy Policy</h1>
-  <p class="updated">Last updated: November 11, 2026</p>
+  <p class="updated">Last updated: November 26, 2026</p>
 
   <p>This Privacy Policy explains what personal data the MOVE FAT POTATO mobile app (the “App”) collects,
   how it is used and shared, and the choices you have. It applies to the App on both iOS and Android.</p>
+  <p>Your MOVE FAT POTATO account also signs you in to <strong>Potator</strong>, our potato strategy game. What
+  Potator does with your data is explained in the <a href="potator/">Potator privacy policy</a>.
+  To delete your account, see <a href="delete-account/">Delete your account</a>.</p>
 
   <h2>1) Who we are (Data Controller)</h2>
   <ul>
@@ -109,8 +112,11 @@
   <h3>2.8 Technical data</h3>
   <ul>
     <li>Our servers see your IP address when the App connects. We use it briefly to limit abuse (for example too many
-      sign-in attempts) and do not store it in our database. Our hosting provider may keep it in short-lived
-      server logs.</li>
+      sign-in attempts) and do not store it in our database.</li>
+    <li>Our server writes one log line per request: the time, the address called, the result, and your internal user
+      identifier when you are signed in. It does not log your username, email or health data. These logs, and the
+      hosting provider’s own connection logs (which can include your IP address), are kept by our hosting provider for
+      up to 30 days, then deleted. We use them to fix problems and investigate abuse.</li>
     <li>The App contains no advertising, analytics or crash-reporting library. If you chose to share diagnostics with
       Apple or Google on your device, they may share anonymous crash reports with us.</li>
   </ul>
@@ -128,14 +134,20 @@
   <h2>4) Legal bases for processing (GDPR)</h2>
   <p>For users in the EEA/UK, we rely on the following legal bases under GDPR:</p>
   <ul>
-    <li><strong>Contract (Art. 6(1)(b)):</strong> to provide the App features you request (account, leaderboards,
-      territory, teams and groups).</li>
-    <li><strong>Explicit consent (Art. 9(2)(a) and Art. 6(1)(a)):</strong> for reading your health and fitness data
-      (steps and distance).</li>
-    <li><strong>Consent (Art. 6(1)(a)):</strong> for precise and background location, motion activity, push
-      notifications, and sharing your data with other players (section 5.2). You can withdraw consent at any time.</li>
-    <li><strong>Legitimate interests (Art. 6(1)(f)):</strong> to secure the App, keep the competition fair, prevent
-      fraud and abuse, and improve reliability (balanced against your rights).</li>
+    <li><strong>Contract (Art. 6(1)(b)):</strong> to provide the App you signed up for: your account, the
+      exploration map, territory, seasons, achievements, teams and groups, and showing your username, look, tiles and
+      results to other players, because MOVE FAT POTATO is a social competition. You can limit what others see with
+      the controls in section 5.2.</li>
+    <li><strong>Explicit consent (Art. 9(2)(a) and Art. 6(1)(a)):</strong> for reading your steps and distance from
+      Apple Health or Health Connect, sending them to our servers, and showing them to other players as described in
+      section 5.1. You give it on the “Share your steps” screen and in the system permission dialog. You can withdraw it
+      at any time by turning data sharing off in the App’s settings or removing the Health permission; this does not
+      affect what was processed before.</li>
+    <li><strong>Consent (Art. 6(1)(a)):</strong> for background location, motion activity and push notifications,
+      which you allow in your phone’s permission dialogs and can turn off there at any time.</li>
+    <li><strong>Legitimate interests (Art. 6(1)(f)):</strong> to secure the App, keep the competition fair (for example
+      the step and map plausibility checks), prevent fraud and abuse, keep server logs, and fix problems. You can object
+      to this processing by writing to us.</li>
     <li><strong>Legal obligation (Art. 6(1)(c)):</strong> where we must comply with applicable law.</li>
   </ul>
 
@@ -169,7 +181,9 @@
     <li><strong>Data sharing:</strong> you can turn data sharing off in the App’s settings. Other players then see
       you as “Private player” everywhere: your numbers still count on leaderboards under that name so totals add up,
       but you can’t be crowned King or Fatboy, you leave group rankings, and nobody can open your step history.
-      Features that need sharing are paused for you until you turn it back on.</li>
+      Features that need sharing are paused for you until you turn it back on. This setting covers MOVE FAT POTATO
+      only: in Potator, opponents see your username and look (see the <a href="potator/">Potator privacy
+      policy</a>).</li>
   </ul>
 
   <h3>5.3 Service providers</h3>
@@ -177,8 +191,12 @@
   <ul>
     <li><strong>Google</strong>: sign-in, Google Maps (Android), and push notifications (Firebase Cloud Messaging);</li>
     <li><strong>Apple</strong>: sign-in, Apple Maps/MapKit (iOS), and push notifications (APNs);</li>
-    <li><strong>Our hosting provider</strong> (currently Render, United States), which stores App data on our behalf.</li>
+    <li><strong>Our hosting provider</strong> (currently Render Services, Inc., United States), which runs our server
+      and database and keeps the server logs described in section 2.8.</li>
   </ul>
+  <p>When the App shows a map, your phone loads the map from Apple (iOS) or Google (Android), which then see your IP
+  address and the area on screen under their own privacy policies. We never send them your explored squares or
+  tiles.</p>
   <p>Landmark names and positions come from Wikidata. We download them in advance; no data about you is sent to
   Wikidata.</p>
 
@@ -186,22 +204,28 @@
   <p>We may disclose data if required by law, court order, or to protect rights and safety.</p>
 
   <h2>6) International data transfers</h2>
-  <p>Your data may be processed in countries outside the EEA/UK (for example, where our hosting provider or a service
-  provider is located in the United States). Where applicable, we rely on appropriate safeguards such as the European
-  Commission’s Standard Contractual Clauses (SCCs), and we take additional measures as needed to protect your data.</p>
+  <p>Our server and database are hosted by Render in the United States, and Apple and Google are US companies, so your
+  data is transferred outside the EEA/UK. Render, Apple and Google are certified under the EU-U.S. Data Privacy
+  Framework, which the European Commission found to give adequate protection (decision of 10 July 2023), and their
+  data processing terms also include the Commission’s Standard Contractual Clauses. You can check a company’s
+  certification at <a href="https://www.dataprivacyframework.gov/list">dataprivacyframework.gov</a> and ask us for a
+  copy of the safeguards.</p>
 
   <h2>7) Data retention</h2>
   <ul>
-    <li><strong>Account, step, distance, explored squares, landmark visits, team and group data:</strong> kept while
-      your account is active.</li>
+    <li><strong>Account, step, distance, explored squares, landmark visits, team and group data, and your activity
+      inbox:</strong> kept until you delete your account. The App shows the last 30 days of the inbox; older lines
+      stay stored with your account.</li>
     <li><strong>Territory tiles:</strong> the map is wiped at the end of each season (about every two months). The
       season’s final standings are kept as season history.</li>
     <li><strong>Privacy zone:</strong> kept until you remove it.</li>
-    <li><strong>Group invites:</strong> expire 14 days after they are sent.</li>
+    <li><strong>Group invites:</strong> stop working 14 days after they are sent. The invite record stays with the
+      group until the inviter’s or the invitee’s account is deleted.</li>
+    <li><strong>Server logs:</strong> up to 30 days (section 2.8).</li>
     <li><strong>After you delete your account:</strong> your account and associated data, including your step and
       distance history, explored squares, tiles, landmark visits, Hall of Fame entries, achievements, team and group
-      memberships, inbox and push tokens, are deleted. Past season standings are a snapshot of each season’s final
-      results and still include your username and results; email us and we will remove your name from them.
+      memberships, inbox and push tokens, are deleted. In past seasons’ final standings, your row becomes an anonymous
+      “Private player” with no link to you, so the other players’ results still add up.
       Groups you own pass to their longest-standing member. Copies in our hosting
       provider’s routine backups are overwritten as those backups expire. We may keep some information where the law
       requires it or to resolve disputes.</li>
@@ -216,9 +240,13 @@
     <li>Restrict or object to processing</li>
     <li>Data portability</li>
     <li>Withdraw consent at any time (this does not affect processing already performed)</li>
+    <li>Give instructions about what happens to your data after your death (France)</li>
   </ul>
-  <p>You can exercise your rights by contacting us at lolfun75016@gmail.com. You can also delete your account directly
-  inside the App.</p>
+  <p>You can exercise your rights by contacting us at lolfun75016@gmail.com. Please give your username, and write from
+  the email address of your account if you can; we may ask a question to check that the account is yours. We answer
+  within one month. For portability, we send your data as a JSON file. You can also delete your account directly
+  inside the App (Settings → Delete account) or follow the steps on our <a href="delete-account/">account deletion
+  page</a>.</p>
 
   <h2>9) Managing your permissions</h2>
   <p>You can review or revoke any permission at any time. Some features may be limited if you do.</p>
@@ -247,18 +275,25 @@
 
   <h2>11) Children</h2>
   <p>The App is not intended for children under 15. If you believe a child under 15 has provided personal data,
-  contact us and we will delete it.</p>
+  contact us and we will delete it. Potator, which uses the same account, is open to players aged 13 and over; see the
+  <a href="potator/">Potator privacy policy</a>.</p>
 
   <h2>12) Complaints</h2>
   <p>If you are in the EEA/UK, you have the right to lodge a complaint with your local data protection authority (in
-  France, the CNIL: <a href="https://www.cnil.fr">www.cnil.fr</a>). We encourage you to contact us first so we can try
-  to resolve your concern.</p>
+  France, the CNIL, 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07, or online at
+  <a href="https://www.cnil.fr/fr/plaintes">www.cnil.fr/fr/plaintes</a>). We encourage you to contact us first so we can
+  try to resolve your concern.</p>
 
-  <h2>13) Changes to this policy</h2>
+  <h2>13) This website</h2>
+  <p>This website sets no cookies and contains no analytics, advertising or tracking. It is hosted by GitHub Pages
+  (GitHub, Inc., United States), which may log visitors’ IP addresses for security, under GitHub’s own privacy
+  statement.</p>
+
+  <h2>14) Changes to this policy</h2>
   <p>We may update this policy from time to time. We will revise the “Last updated” date above and, when appropriate,
   notify you in the App.</p>
 
-  <h2>14) Contact</h2>
+  <h2>15) Contact</h2>
   <p>Email us at: lolfun75016@gmail.com</p>
 
 </body>
