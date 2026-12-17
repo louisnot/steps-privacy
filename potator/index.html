@@ -25,7 +25,7 @@
 <body>
 
   <h1>Potator — Privacy Policy</h1>
-  <p class="updated">Last updated: November 26, 2026</p>
+  <p class="updated">Last updated: December 17, 2026</p>
 
   <p>This Privacy Policy explains what personal data the Potator mobile game (the “Game”) collects, how it is used
   and shared, and the choices you have. It applies to the Game on iOS, iPadOS and Android.</p>
@@ -43,9 +43,10 @@
   <h2>2) Playing without an account</h2>
   <ul>
     <li>Your games against the computer, pass-and-play games, outfits, settings and progress are kept <strong>on your
-      phone only</strong>. We do not receive them, except as described in section 3.3 if you sign in later.</li>
+      phone only</strong> (and in your phone’s own backup, if you use one). We do not receive them, except as described
+      in section 3.3 if you sign in later.</li>
     <li>To show whether online play is open, the Game asks our server from time to time. That request carries no
-      account or game data; our server sees your IP address (section 3.5).</li>
+      account or game data; our server sees your IP address (section 3.6).</li>
     <li>The Game shows ads after your first finished game (section 4).</li>
   </ul>
 
@@ -67,46 +68,98 @@
   <ul>
     <li>your rating (Elo), which starts at 1500 and changes only with ranked games, and your ranked wins, losses and
       draws;</li>
-    <li>the outfit and frame you choose for your potatoes;</li>
+    <li>the outfit you choose for your potatoes;</li>
     <li>your phone’s time zone (for example “Europe/Paris”), so win goals such as a night win are judged in your own
-      time.</li>
+      time. We do not use it to send notifications, and we store no quiet hours;</li>
+    <li>whether friends can invite you (on until you turn it off).</li>
   </ul>
 
   <h3>3.3 Your games</h3>
   <ul>
-    <li><strong>Online games</strong> (a private game with a code, or a ranked game): the map, the turn clock, which side
-      you played, the board and the last move, the result and why the game ended, your rating before and after (ranked
-      games), each player’s time zone when the game started, and when it started and ended.</li>
+    <li><strong>Online games</strong> (a friend game, by invite or with a code, or a ranked game): the map, the turn
+      clock, who made the game and its code if it has one, which side you played, the board and the last move, missed
+      turns, the result and why the game ended, your rating before and after (ranked games), each player’s time zone when
+      the game started, and when it was made, started and ended. Games that were called off are kept too.</li>
+    <li><strong>Looking for a ranked game:</strong> your search is held in our server’s memory, not in our database. If
+      you leave the Game while searching, it is held for up to 10 minutes.</li>
     <li><strong>Games against the computer:</strong> for the win rewards, the Game sends each finished game’s
       identifier, end time and time zone, the computer’s level, the map style, and how many potatoes each side had.
-      At most 30 games a day count. Games you played before signing in are sent once, the first time you sign in.</li>
+      At most 30 games a day count. Games you play while signed out are sent the next time you sign in.</li>
     <li><strong>Pass-and-play games</strong> are never sent to us.</li>
   </ul>
 
-  <h3>3.4 Notifications (iPhone and iPad)</h3>
-  <p>If you allow notifications, we store a push notification token from Apple Push Notification service, so we can tell
-  you when a ranked player is looking for a game. The token is removed when you sign out of the Game.</p>
-
-  <h3>3.5 Technical data</h3>
+  <h3>3.4 Friends: invites, recent players and blocked players</h3>
+  <p>Any player who knows your username can invite you to a game, unless you block them or turn invites off.</p>
   <ul>
-    <li>Online games use a live connection to our server. Our server sees your IP address. We use it briefly to limit
-      abuse and do not store it in our database.</li>
+    <li><strong>Invites:</strong> an invite can be answered for <strong>60 seconds</strong>. We keep a record of it
+      afterwards: who invited whom, the map and turn clock, when it was sent and ended, what became of it (accepted,
+      refused, unanswered or taken back), whether it was kept silent, and the game it led to. We use these records to
+      limit repeated invites. Section 7 says how long we keep them.</li>
+    <li><strong>Not now:</strong> that player’s invites stay silent for an hour. We store who, and until when.</li>
+    <li><strong>Blocked players:</strong> we store which players you block, and when. You and a player you blocked
+      cannot start a game together, by invite, with a code or in ranked games. <strong>We do not tell them.</strong> To
+      unblock someone, tap <em>Play online</em>, then the <em>…</em> button, then <em>Blocked players</em>.</li>
+    <li><strong>Recent players:</strong> the Game shows you the last 10 players you finished a friend game with. We work
+      this out from your finished games, and you appear in their list in the same way.</li>
+    <li><strong>Turning invites off:</strong> switch off <em>Friends can invite me</em> under the same <em>…</em>
+      button. Codes and ranked games still work.</li>
+    <li><strong>Sending a link or a code:</strong> this opens your phone’s share menu with a message that holds your
+      username and a link to our website, or your game’s code. You choose who gets it, and it does not go through our
+      server.</li>
+  </ul>
+
+  <h3>3.5 Notifications (iPhone, iPad and Android)</h3>
+  <p>The Game sends three notifications: a friend invites you; your friend is ready and your game is waiting; and, if you
+  left the Game while looking for a ranked game, somebody is looking for one.</p>
+  <ul>
+    <li><strong>What we store:</strong> a push notification token for each phone you are signed in on (10 at most), and
+      whether it is an Apple or an Android device. The token comes from <strong>Apple Push Notification service</strong>
+      on iPhone and iPad, and from <strong>Firebase Cloud Messaging by Google</strong> on Android.</li>
+    <li><strong>When:</strong> the Game asks for the token only once you are signed in and notifications are allowed.
+      iPhone, iPad and Android 13 or later ask you first. Android 12 and earlier do not ask: there, notifications are on
+      from the start, until you turn them off in your phone’s settings.</li>
+    <li><strong>What Apple or Google receives:</strong> they deliver the notification, so its text passes through them.
+      The first two carry your friend’s username and an identifier of the invite or game. The ranked one carries only the
+      other player’s rank.</li>
+    <li><strong>On Android,</strong> Firebase also uses its own identifier for your installation of the Game. According to
+      Google, it receives your phone’s model and system version too, not linked to that identifier. See
+      <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. We do not use Firebase
+      for analytics.</li>
+    <li><strong>Turning them off:</strong> <code>Settings → Notifications → Potator</code> on iPhone and iPad,
+      <code>Settings → Apps → Potator → Notifications</code> on Android. Our server removes the token when you sign out
+      (your phone must be online), or when Apple or Google tells us it no longer works.</li>
+  </ul>
+
+  <h3>3.6 Technical data</h3>
+  <ul>
+    <li>While you are signed in and the Game is on your screen, it keeps a live connection to our server, so an invite
+      can reach you anywhere in the Game. Our server sees your IP address. We use it briefly to limit abuse and do not
+      store it in our database.</li>
     <li>Our server writes one log line per request: the time, the address called, the result, and your internal user
       identifier when you are signed in. These logs, and our hosting provider’s own connection logs (which can include
       your IP address), are kept for up to 30 days, then deleted.</li>
     <li>Your sign-in tokens are kept in your phone’s secure storage (Keychain on iOS, Keystore on Android).</li>
   </ul>
 
-  <h3>3.6 What other players see</h3>
+  <h3>3.7 What other players see</h3>
   <ul>
     <li>Your opponent in a game sees your <strong>username</strong>, your big potato (your MOVE FAT POTATO icon and
       border), your outfit, whether you are connected, and in ranked games your <strong>rating</strong>. In ranked
-      games your opponent is a player you do not know.</li>
-    <li>MOVE FAT POTATO’s “data sharing” setting does not apply in Potator: opponents always see your username and
-      look. If you do not want that, play against the computer or pass and play.</li>
-    <li>Opponents never see your email address, your time zone, or anything from MOVE FAT POTATO other than your
-      username, icon and border.</li>
-    <li>After you delete your account, your past games show you as “Deleted player”.</li>
+      games your opponent is usually a player you do not know.</li>
+    <li><strong>A friend you invite</strong> sees your <strong>username</strong>, in the Game or in a notification on
+      their phone. If one of you leaves before the game starts, the other sees that the Game is waiting for them.</li>
+    <li><strong>A player who types your username</strong> to invite you can tell that you have used Potator’s online
+      play, and whether you are in an online game at that moment. The whole username is needed: the Game has no player
+      search and suggests no names. If you said Not now, blocked them or turned invites off, they only read that you
+      didn’t answer.</li>
+    <li><strong>Players you finished a friend game with</strong> see your username and icon among their recent players,
+      even if you blocked them.</li>
+    <li>MOVE FAT POTATO’s “data sharing” setting does not apply in Potator: opponents and friends you invite always see
+      your username, and opponents your look. If you do not want that, play against the computer or pass and play.</li>
+    <li>Other players never see your email address, your time zone, whom you blocked, or anything from MOVE FAT POTATO
+      other than your username, icon and border.</li>
+    <li>After you delete your account, you leave other players’ recent and blocked lists, and your past games show you as
+      “Deleted player”.</li>
   </ul>
 
   <h2>4) Ads</h2>
@@ -129,7 +182,8 @@
     <li>Google processes this data as a separate controller, under its own policies: see
       <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps
       that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
-    <li>We never send Google your account, username or games, and we never receive your advertising identifier.</li>
+    <li>For ads, we never send Google your account, username or games, and we never receive your advertising identifier.
+      Notifications on Android also go through Google, but separately from ads (section 3.5).</li>
   </ul>
   <p><strong>Changing your choice:</strong> in the EEA, UK and Switzerland, tap <em>Privacy choices</em> (the shield
   button on the main menu) to open Google’s form again. On iOS you can also turn tracking off in
@@ -139,13 +193,16 @@
   <h2>5) Legal bases for processing (GDPR)</h2>
   <ul>
     <li><strong>Contract (Art. 6(1)(b)):</strong> your account, online and ranked games, ratings, win rewards and the
-      time zone they need, and showing your username and look to your opponents.</li>
+      time zone they need, invites, recent and blocked players, and showing your username and look to the people you play
+      or invite.</li>
     <li><strong>Consent (Art. 6(1)(a) and, for storing and reading information on your phone, Article 82 of the French
       Data Protection Act):</strong> personalised ads and ad measurement (Google’s consent form and Apple’s tracking
-      prompt), and push notifications. You can withdraw consent at any time as described above.</li>
+      prompt), and push notifications where your phone asks you to allow them. You can withdraw consent at any time as
+      described above.</li>
     <li><strong>Legitimate interests (Art. 6(1)(f)):</strong> showing ads that are not personalised to pay for the server,
-      keeping games fair (for example the limit of 30 computer games a day), securing the Game, preventing abuse, keeping
-      server logs and fixing problems. You can object by writing to us.</li>
+      keeping games fair (for example the limit of 30 computer games a day), limiting repeated invites, push
+      notifications on Android 12 and earlier (you can turn them off in your phone’s settings), securing the Game,
+      preventing abuse, keeping server logs and fixing problems. You can object by writing to us.</li>
     <li><strong>Legal obligation (Art. 6(1)(c)):</strong> where we must comply with applicable law.</li>
   </ul>
 
@@ -153,8 +210,10 @@
   <ul>
     <li><strong>Render Services, Inc.</strong> (United States) hosts our server and database and keeps the server
       logs.</li>
-    <li><strong>Apple</strong>: Sign in with Apple and push notifications (APNs).</li>
-    <li><strong>Google</strong>: Google sign-in on Android, and AdMob ads (as a separate controller, section 4).</li>
+    <li><strong>Apple</strong>: Sign in with Apple, and push notifications on iPhone and iPad (Apple Push Notification
+      service).</li>
+    <li><strong>Google</strong>: Google sign-in and push notifications (Firebase Cloud Messaging) on Android, and AdMob
+      ads (as a separate controller, section 4).</li>
   </ul>
   <p>These are US companies, so your data is transferred outside the EEA/UK. Render, Apple and Google are certified under
   the EU-U.S. Data Privacy Framework, which the European Commission found to give adequate protection (decision of
@@ -166,9 +225,16 @@
   <ul>
     <li><strong>On your phone:</strong> until you delete the Game or its data.</li>
     <li><strong>Account, Potator profile and computer-game records:</strong> until you delete your account.</li>
-    <li><strong>Online games:</strong> kept after they end, so ratings and the other player’s history add up. When you
-      delete your account, your seat in those games is emptied and the game keeps no link to you.</li>
-    <li><strong>Push tokens:</strong> until you sign out, the token stops working, or you delete your account.</li>
+    <li><strong>Online games:</strong> kept after they end, so ratings and the other player’s record add up. When you
+      delete your account, your seat in those games is emptied. What stays (the board, the result, the ratings and time
+      zones at the time) has no link to you.</li>
+    <li><strong>Invites:</strong> they stop working after 60 seconds. The record stays until you or the other player
+      deletes their account.</li>
+    <li><strong>Blocked players:</strong> until you unblock them, or one of you deletes their account. After you unblock
+      someone, or once the hour of a Not now is over, a record linking your two accounts stays until one of you deletes
+      their account, but it no longer does anything.</li>
+    <li><strong>Push tokens:</strong> until you sign out, the token stops working, or you delete your account. Firebase’s
+      identifier on Android is kept under Google’s own retention rules.</li>
     <li><strong>Server logs:</strong> up to 30 days.</li>
     <li><strong>Ad data held by Google:</strong> under Google’s own retention rules.</li>
   </ul>
@@ -180,7 +246,9 @@
   ask a question to check that the account is yours, and we answer within one month.</p>
   <p>To delete your account, use <em>Delete account</em> in Potator (<em>Play online</em>, then the <em>…</em> button)
   or in MOVE FAT POTATO (Settings), or follow the steps on our
-  <a href="../delete-account/">account deletion page</a>. Deleting it removes your data from both games.</p>
+  <a href="../delete-account/">account deletion page</a>. Deleting it removes your data from both games. In Potator that
+  is your profile, your computer-game records, your push tokens, every invite you sent or received, and every block and
+  Not now between you and other players. Only your past online games stay, with your seat emptied (section 7).</p>
 
   <h2>9) Children</h2>
   <p>The Game is intended for players aged <strong>13 and over</strong>. It is not designed for children, and it is not
