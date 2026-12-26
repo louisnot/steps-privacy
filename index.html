@@ -25,13 +25,14 @@
 <body>
 
   <h1>MOVE FAT POTATO — Privacy Policy</h1>
-  <p class="updated">Last updated: December 22, 2026</p>
+  <p class="updated">Last updated: December 25, 2026</p>
 
   <p>This Privacy Policy explains what personal data the MOVE FAT POTATO mobile app (the “App”) collects,
   how it is used and shared, and the choices you have. It applies to the App on both iOS and Android.</p>
   <p>Your MOVE FAT POTATO account also signs you in to <strong>Potator</strong>, our potato strategy game. What
   Potator does with your data is explained in the <a href="potator/">Potator privacy policy</a>.
   To delete your account, see <a href="delete-account/">Delete your account</a>.</p>
+  <p>See also our <a href="terms/">Terms of Service</a> and <a href="how-to-play/">How to play</a>.</p>
 
   <h2>1) Who we are (Data Controller)</h2>
   <ul>
@@ -75,7 +76,7 @@
       walks keep revealing the map and holding territory without you opening the App.</li>
   </ul>
   <p>Your phone turns your position into map squares of about 100&nbsp;m (0.001° of latitude and longitude). Only
-  those squares leave your phone, <strong>never your GPS coordinates or your route</strong>. For each square we
+  those squares leave your phone, <strong>never your GPS coordinates or your route</strong>. For each square you walk we
   receive the time you walked it, which decides who captured a tile last. We store:</p>
   <ul>
     <li>the squares you have explored, with the date they reached our servers;</li>
@@ -97,9 +98,8 @@
   before storing it, so <strong>the real spot is never stored</strong>. We keep the shifted center and the radius
   until you remove the zone. See section 5.2 for what the zone hides.</p>
 
-  <h3>2.6 Teams and groups</h3>
+  <h3>2.6 Groups</h3>
   <ul>
-    <li><strong>Teams:</strong> the team you create or join, its name and color, and your requests to join a team.</li>
     <li><strong>Groups:</strong> the groups you join, your role, the invites you send and receive (an invite expires
       after 14 days), the King and Fatboy titles you win, and any dare you write (up to 80 characters) or confirm.</li>
     <li><strong>Activity inbox:</strong> a list of what happened in your groups (someone joined, you were invited,
@@ -122,13 +122,51 @@
       Apple or Google on your device, they may share anonymous crash reports with us.</li>
   </ul>
 
+  <h3>2.9 Go for a walk</h3>
+  <p>“Go for a walk” suggests a round trip of real places for the number of steps you choose. When you ask for one,
+  your phone sends us:</p>
+  <ul>
+    <li>the number of steps, and your average step length worked out from your Health data;</li>
+    <li>where the walk starts: the city you picked, or, for “Where I am”, the center of the 100&nbsp;m map square you
+      are in, <strong>never your GPS position</strong>;</li>
+    <li>your time zone, because the number of new walks is counted per day;</li>
+    <li>whether “Into the fog” is on, and the places it already showed you, so that “Another one” brings new ones; and</li>
+    <li>what you typed under “Anything you feel like?”, only if you said OK to the AI.</li>
+  </ul>
+  <p>Our server then looks at the map squares you have explored, to offer you places and street corners you have not
+  been to. We send your explored map to nobody, and we never mark a place as new to you. But which places we send to the
+  two services below can depend on it: with “Into the fog” on, most or all of them can be places you have not been
+  to.</p>
+  <p><strong>The AI.</strong> The App asks you before it uses AI. If you say OK, we send Claude, an AI made by
+  Anthropic, what you typed, the number of steps, and a list of public places around the start with how far each one is.
+  We never send it your username, your account, your position or your explored map. It picks the stops and
+  writes one short line about each. If you say no, the stops are picked without AI and nothing goes to Anthropic. Please
+  don’t type names, health details or anything private there.</p>
+  <p><strong>Walking distances</strong> come from openrouteservice. It receives the start (the center of the square) and
+  the places around it, and nothing about you.</p>
+  <p><strong>What we keep:</strong></p>
+  <ul>
+    <li><strong>A walk made without AI:</strong> we don’t keep it.</li>
+    <li><strong>A walk made with AI:</strong> what you typed, the number of steps, the day, the rough area of the start
+      (a square of about 1&nbsp;km), and the AI’s answer. We keep them with your account for 90 days, to improve the
+      walks and to look into abuse.</li>
+    <li><strong>A report:</strong> if you report a problem with a walk, the reason, the stop, your note, the stops of
+      that walk and the day. We keep them with your account for 90 days, to look into the problem and so that a place
+      you reported as closed or unsafe is not suggested to you during that time.</li>
+  </ul>
+  <p>We don’t record which walk you start or which stops you tick off: that stays on your phone. Walking still reveals your
+  map as on any other walk (section 2.3): we receive the squares you walk, and the square of each stop you reach, even when
+  you pass it up to about 150&nbsp;m away.</p>
+
   <h2>3) How we use your data</h2>
   <ul>
     <li>Provide App functionality: accounts, step and distance tracking, the exploration map, the territory game,
-      seasons, landmarks, achievements and cosmetics, leaderboards, the Hall of Fame, teams and groups, and syncing</li>
-    <li>Send notifications you have enabled: the King and Fatboy of the week and month, team and group events,
+      seasons, landmarks, achievements and cosmetics, leaderboards, the Hall of Fame, groups, walk suggestions, and
+      syncing</li>
+    <li>Send notifications you have enabled: the King and Fatboy of the week and month, group events,
       a daily summary of tiles you lost, season updates, sync reminders, and a reminder before your session expires</li>
-    <li>Keep the competition fair, maintain security, prevent abuse, and troubleshoot issues</li>
+    <li>Keep the competition fair, maintain security, prevent and look into abuse, handle the problems you report, and
+      troubleshoot issues</li>
     <li>Comply with legal obligations (if applicable)</li>
   </ul>
 
@@ -136,7 +174,7 @@
   <p>For users in the EEA/UK, we rely on the following legal bases under GDPR:</p>
   <ul>
     <li><strong>Contract (Art. 6(1)(b)):</strong> to provide the App you signed up for: your account, the
-      exploration map, territory, seasons, achievements, teams and groups, and showing your username, look, tiles and
+      exploration map, territory, seasons, achievements, groups, the walks you ask for, and showing your username, look, tiles and
       results to other players, because MOVE FAT POTATO is a social competition. You can limit what others see with
       the controls in section 5.2.</li>
     <li><strong>Explicit consent (Art. 9(2)(a) and Art. 6(1)(a)):</strong> for reading your steps and distance from
@@ -146,9 +184,11 @@
       at any time by turning data sharing off in the App’s settings or removing the Health permission; this does not
       affect what was processed before.</li>
     <li><strong>Consent (Art. 6(1)(a)):</strong> for background location, motion activity and push notifications,
-      which you allow in your phone’s permission dialogs and can turn off there at any time.</li>
+      which you allow in your phone’s permission dialogs and can turn off there at any time; and for letting the AI
+      pick your walk stops, which you can turn off in the App’s settings at any time.</li>
     <li><strong>Legitimate interests (Art. 6(1)(f)):</strong> to secure the App, keep the competition fair (for example
-      the step and map plausibility checks), prevent fraud and abuse, keep server logs, and fix problems. You can object
+      the step and map plausibility checks), prevent and look into fraud and abuse (including keeping AI walk requests
+      and reports for 90 days), improve the walks, keep server logs, and fix problems. You can object
       to this processing by writing to us.</li>
     <li><strong>Legal obligation (Art. 6(1)(c)):</strong> where we must comply with applicable law.</li>
   </ul>
@@ -165,8 +205,7 @@
     <li>If you are crowned <strong>King or Fatboy</strong> of the week or month, every player receives a notification
       naming you with your average steps per day.</li>
     <li>When a player taps a <strong>tile you hold</strong>, inside an area they have explored themselves, they see
-      your username, look, team and number of tiles.</li>
-    <li><strong>Your teammates</strong> can see the squares you have explored on the team map.</li>
+      your username, look and number of tiles.</li>
     <li><strong>Members of your groups</strong> can see your steps for the current week or month, the titles you win,
       the dares you set and whether you paid yours, and a group total of explored squares (a number only, never
       who explored where). They also see your result of the day’s Daily
@@ -177,6 +216,7 @@
   </ul>
   <p>The App also shows the ranked leaderboard of our game Potator. If you have finished a ranked game there, all players
   can see your username, look, rating, place, and ranked wins, losses and draws, whether or not data sharing is on.</p>
+  <p>Other players never see the walks you ask for, what you type there, or what you report.</p>
   <p>We never show other players your GPS coordinates, your routes, the times you walked, or the center of your
   privacy zone.</p>
 
@@ -191,7 +231,9 @@
       see your name on it. It is grey for everyone else, inside your privacy zone, and when data sharing is off.</li>
     <li><strong>Privacy zone:</strong> inside your zone and a small margin around it, your tiles still count but are grey
       and show their owner as “Private player”. The squares you explored inside the zone itself are left out of your
-      teammates’ team map and your groups’ totals.</li>
+      groups’ totals.</li>
+    <li><strong>AI picks my walk stops:</strong> the App asks before it uses AI for the first time. You can turn it off
+      in the App’s settings at any time; walks are then picked without AI.</li>
     <li><strong>Data sharing:</strong> you can turn data sharing off in the App’s settings. Other players then see
       you as “Private player” everywhere: your numbers still count on leaderboards under that name so totals add up,
       but you can’t be crowned King or Fatboy, you leave group rankings, and nobody can open your step history.
@@ -206,13 +248,19 @@
     <li><strong>Google</strong>: sign-in, Google Maps (Android), and push notifications (Firebase Cloud Messaging);</li>
     <li><strong>Apple</strong>: sign-in, Apple Maps/MapKit (iOS), and push notifications (APNs);</li>
     <li><strong>Our hosting provider</strong> (currently Render Services, Inc., United States), which runs our server
-      and database and keeps the server logs described in section 2.8.</li>
+      and database and keeps the server logs described in section 2.8;</li>
+    <li><strong>Anthropic</strong> (Anthropic Ireland, Limited), only if you let the AI pick your walk stops: it
+      receives what section 2.9 lists. Anthropic deletes it within 30 days. If it is flagged as breaking its usage
+      policy, Anthropic keeps it for up to 2 years, and its safety rating for up to 7. It is not used to train its
+      models;</li>
+    <li><strong>HeiGIT gGmbH</strong> (Heidelberg, Germany), which runs openrouteservice, for walking distances: it
+      receives the center of the start square and the places around it, with no name, account or identifier.</li>
   </ul>
   <p>When the App shows a map, your phone loads the map from Apple (iOS) or Google (Android), which then see your IP
   address and the area on screen under their own privacy policies. We never send them your explored squares or
   tiles.</p>
-  <p>Landmark names and positions come from Wikidata. We download them in advance; no data about you is sent to
-  Wikidata.</p>
+  <p>Landmarks come from Wikidata, places for walks from OpenStreetMap, and cities from GeoNames. We download them
+  area by area; no data about you is sent to any of the three.</p>
 
   <h3>5.4 Legal requirements</h3>
   <p>We may disclose data if required by law, court order, or to protect rights and safety.</p>
@@ -224,22 +272,27 @@
   data processing terms also include the Commission’s Standard Contractual Clauses. You can check a company’s
   certification at <a href="https://www.dataprivacyframework.gov/list">dataprivacyframework.gov</a> and ask us for a
   copy of the safeguards.</p>
+  <p>If you let the AI pick your walk stops, what we send to Anthropic can be processed in the United States. Our
+  contract with Anthropic includes the Commission’s Standard Contractual Clauses.</p>
 
   <h2>7) Data retention</h2>
   <ul>
-    <li><strong>Account, step, distance, explored squares, landmark visits, team and group data, and your activity
+    <li><strong>Account, step, distance, explored squares, landmark visits, group data, and your activity
       inbox:</strong> kept until you delete your account. The App shows the last 30 days of the inbox; older lines
       stay stored with your account.</li>
     <li><strong>Territory tiles:</strong> the live map is reset at the end of each season (about every two months).
       Each season’s final map (which player held each square, and when they last walked it) and its final
-      standings are kept as season history.</li>
+      standings are kept as season history. The standings of Season 2 (fall 2026) also show the team you played in;
+      teams no longer exist.</li>
+    <li><strong>Walks:</strong> AI walk requests and the walks you report are kept for 90 days, then deleted
+      (section 2.9). They are deleted at once if you delete your account.</li>
     <li><strong>Privacy zone:</strong> kept until you remove it.</li>
     <li><strong>Group invites:</strong> stop working 14 days after they are sent. The invite record stays with the
       group until the inviter’s or the invitee’s account is deleted.</li>
     <li><strong>Server logs:</strong> up to 30 days (section 2.8).</li>
     <li><strong>After you delete your account:</strong> your account and associated data, including your step and
-      distance history, explored squares, tiles (yours on past seasons’ maps included), landmark visits, Hall of Fame entries, achievements, team and group
-      memberships, inbox and push tokens, are deleted. In past seasons’ final standings, your row becomes an anonymous
+      distance history, explored squares, tiles (yours on past seasons’ maps included), landmark visits, Hall of Fame entries, achievements, group
+      memberships, inbox, AI walk requests, walk reports and push tokens, are deleted. In past seasons’ final standings, your row becomes an anonymous
       “Private player” with no link to you, so the other players’ results still add up.
       Groups you own pass to their longest-standing member. Copies in our hosting
       provider’s routine backups are overwritten as those backups expire. We may keep some information where the law
