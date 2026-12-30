@@ -85,9 +85,10 @@
       que tes balades continuent de dévoiler la carte et de tenir ton territoire sans que tu ouvres l'App.</li>
   </ul>
   <p>Ton téléphone transforme ta position en carrés de carte d'environ 100&nbsp;m (0,001° de latitude et de longitude).
-  Seuls ces carrés quittent ton téléphone, <strong>jamais tes coordonnées GPS ni ton trajet</strong>. Pour chaque carré
-  que tu parcours, nous recevons l'heure à laquelle tu l'as parcouru, qui décide qui a pris une zone en dernier. Nous
-  conservons :</p>
+  Pour la carte et le jeu de territoire, nous ne recevons que ces carrés, <strong>jamais tes coordonnées GPS ni ton
+  trajet</strong>. Pour chaque carré que tu parcours, nous recevons l'heure à laquelle tu l'as parcouru, qui décide qui a
+  pris une zone en dernier. Pour dessiner les rues en dessous, ton téléphone charge la carte depuis une société de
+  cartographie (section 5.3). Nous conservons :</p>
   <ul>
     <li>les carrés que tu as explorés, avec la date à laquelle ils sont arrivés sur nos serveurs ;</li>
     <li>les zones que tu tiens cette saison, avec l'heure à laquelle tu les as prises, et pour chaque saison terminée
@@ -135,9 +136,10 @@
       tes données de santé. Ces journaux, et les journaux de connexion propres à notre hébergeur (qui peuvent contenir
       ton adresse IP), sont conservés par notre hébergeur jusqu'à 30 jours, puis supprimés. Nous nous en servons pour
       corriger des problèmes et enquêter sur les abus.</li>
-    <li>L'App ne contient aucune bibliothèque de publicité, de mesure d'audience ou de rapports de plantage. Si tu as
-      choisi de partager des diagnostics avec Apple ou Google sur ton appareil, ils peuvent nous transmettre des rapports
-      de plantage anonymes.</li>
+    <li>L'App ne contient aucune bibliothèque de publicité, et aucune que nous utilisons pour des statistiques ou des
+      rapports de plantage. Sur Android, la société qui fournit la carte reçoit quelques données techniques de ton
+      téléphone (section 5.3). Si tu as choisi de partager des diagnostics avec Apple ou Google sur ton appareil, ils
+      peuvent nous transmettre des rapports de plantage anonymes.</li>
   </ul>
 
   <h3>2.9 Partir en balade</h3>
@@ -207,8 +209,9 @@
       cela ne remet pas en cause ce qui a été traité avant.</li>
     <li><strong>Consentement (art. 6(1)(a)) :</strong> pour la localisation en arrière-plan, l'activité de mouvement et
       les notifications push, que tu autorises dans les fenêtres d'autorisation de ton téléphone et que tu peux y
-      désactiver à tout moment ; et pour laisser l'IA choisir les étapes de tes balades, ce que tu peux désactiver dans
-      les réglages de l'App à tout moment.</li>
+      désactiver à tout moment ; pour laisser l'IA choisir les étapes de tes balades, ce que tu peux désactiver dans les
+      réglages de l'App à tout moment ; et pour envoyer des données d'utilisation à Mapbox, ce qui est désactivé tant que
+      tu ne l'actives pas (section 5.2).</li>
     <li><strong>Intérêts légitimes (art. 6(1)(f)) :</strong> pour sécuriser l'App, garder la compétition équitable (par
       exemple les contrôles de vraisemblance des pas et de la carte), prévenir la fraude et les abus et enquêter dessus
       (y compris en gardant les demandes de balade avec l'IA et les signalements pendant 90 jours), améliorer les
@@ -261,6 +264,10 @@
       comptent pas dans les totaux de tes groupes.</li>
     <li><strong>L'IA choisit mes étapes :</strong> l'App te demande avant d'utiliser l'IA pour la première fois. Tu peux
       désactiver ce réglage dans les réglages de l'App à tout moment ; les balades sont alors choisies sans IA.</li>
+    <li><strong>Données d'utilisation Mapbox (Android) :</strong> Mapbox, qui fournit la carte, peut utiliser des données
+      de ton téléphone pour améliorer ses cartes. L'App désactive cela à son premier lancement. Tu peux l'activer ou le
+      désactiver avec l'interrupteur « Télémétrie Mapbox », derrière le petit « i » en bas de la carte. La section 5.3 dit
+      ce qui est envoyé.</li>
     <li><strong>Partage des données :</strong> tu peux désactiver le partage des données dans les réglages de l'App. Les
       autres joueurs te voient alors comme « Profil privé » partout : tes chiffres comptent toujours dans les classements
       sous ce nom pour que les totaux tombent juste, mais tu ne peux pas devenir King ou Fatboy, tu quittes les
@@ -275,8 +282,11 @@
   <p>Nous faisons appel à des prestataires tiers qui traitent des données pour notre compte afin de faire fonctionner
   l'App :</p>
   <ul>
-    <li><strong>Google</strong> : connexion, Google Maps (Android) et notifications push (Firebase Cloud Messaging) ;</li>
-    <li><strong>Apple</strong> : connexion, Apple Maps/MapKit (iOS) et notifications push (APNs) ;</li>
+    <li><strong>Google</strong> : connexion, notifications push (Firebase Cloud Messaging), et Google Maps dans les
+      anciennes versions de l'App Android ;</li>
+    <li><strong>Apple</strong> : connexion, Apple Maps/MapKit (iOS) et notifications push (APNs) ;</li>
+    <li><strong>Mapbox, Inc.</strong> (Washington, DC, États-Unis) : la carte dans l'App Android, comme décrit
+      plus bas ;</li>
     <li><strong>Notre hébergeur</strong> (actuellement Render Services, Inc., États-Unis), qui fait tourner notre serveur
       et notre base de données et conserve les journaux du serveur décrits dans la section 2.8 ;</li>
     <li><strong>Anthropic</strong> (Anthropic Ireland, Limited), seulement si tu laisses l'IA choisir les étapes de tes
@@ -286,9 +296,17 @@
     <li><strong>HeiGIT gGmbH</strong> (Heidelberg, Allemagne), qui exploite openrouteservice, pour les distances à pied,
       qui reçoit le centre du carré de départ et les lieux autour, sans nom, compte ni identifiant.</li>
   </ul>
-  <p>Quand l'App affiche une carte, ton téléphone charge la carte depuis Apple (iOS) ou Google (Android), qui voient alors
-  ton adresse IP et la partie de la carte affichée à l'écran, selon leurs propres politiques de confidentialité. Nous ne
-  leur envoyons jamais tes carrés explorés ni tes zones.</p>
+  <p><strong>La carte.</strong> Quand l'App affiche une carte, ton téléphone la charge depuis Apple (iOS), depuis Mapbox
+  (Android), ou depuis Google (anciennes versions de l'App Android). Cette société voit ton adresse IP et la partie de la
+  carte affichée à l'écran, qui est souvent l'endroit où tu es. Une demande de carte ne contient jamais ton nom, ton
+  compte, tes carrés explorés ni tes zones. Apple et Google traitent ce qu'ils reçoivent selon leurs propres politiques de
+  confidentialité.</p>
+  <p><strong>Mapbox</strong> reçoit aussi le modèle de ton téléphone, la version de son système, et des nombres aléatoires
+  qui représentent ta copie de l'App. Mapbox utilise tout cela pour afficher la carte, pour compter les utilisateurs et
+  nous facturer, et pour protéger et améliorer son service. Mapbox supprime ton adresse IP au bout de 30 jours.</p>
+  <p>Si tu actives les données d'utilisation Mapbox (section 5.2), Mapbox peut aussi recevoir ta position et la façon dont
+  tu utilises la carte, avec un nombre aléatoire qui change chaque jour. Mapbox s'en sert pour améliorer ses cartes, selon
+  sa propre <a href="https://www.mapbox.com/legal/privacy">politique de confidentialité</a>.</p>
   <p>Les lieux célèbres viennent de Wikidata, les lieux des balades d'OpenStreetMap, et les villes de GeoNames. Nous les
   téléchargeons secteur par secteur ; aucune donnée sur toi n'est envoyée à aucun des trois.</p>
 
@@ -297,9 +315,9 @@
   sécurité.</p>
 
   <h2>6) Transferts internationaux de données</h2>
-  <p>Notre serveur et notre base de données sont hébergés par Render aux États-Unis, et Apple et Google sont des sociétés
-  américaines : tes données sont donc transférées hors de l'EEE et du Royaume-Uni. Render, Apple et Google sont
-  certifiés au titre du cadre de protection des données UE–États-Unis (EU-U.S. Data Privacy Framework), dont la
+  <p>Notre serveur et notre base de données sont hébergés par Render aux États-Unis, et Apple, Google et Mapbox sont des
+  sociétés américaines : tes données sont donc transférées hors de l'EEE et du Royaume-Uni. Render, Apple, Google et Mapbox
+  sont certifiés au titre du cadre de protection des données UE–États-Unis (EU-U.S. Data Privacy Framework), dont la
   Commission européenne a reconnu qu'il offre une protection adéquate (décision du 10 juillet 2023), et leurs conditions
   de traitement des données incluent aussi les clauses contractuelles types de la Commission. Tu peux vérifier la
   certification d'une société sur <a href="https://www.dataprivacyframework.gov/list">dataprivacyframework.gov</a> et
