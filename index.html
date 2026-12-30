@@ -75,9 +75,10 @@
     <li><strong>In the background, including when the App is closed</strong> (“Allow all the time” / “Always”), so your
       walks keep revealing the map and holding territory without you opening the App.</li>
   </ul>
-  <p>Your phone turns your position into map squares of about 100&nbsp;m (0.001° of latitude and longitude). Only
-  those squares leave your phone, <strong>never your GPS coordinates or your route</strong>. For each square you walk we
-  receive the time you walked it, which decides who captured a tile last. We store:</p>
+  <p>Your phone turns your position into map squares of about 100&nbsp;m (0.001° of latitude and longitude). For the
+  map and the territory game we receive only those squares, <strong>never your GPS coordinates or your route</strong>.
+  For each square you walk we receive the time you walked it, which decides who captured a tile last. To draw the
+  streets under them, your phone loads the map from a map company (section 5.3). We store:</p>
   <ul>
     <li>the squares you have explored, with the date they reached our servers;</li>
     <li>the tiles you hold this season, with the time you captured them, and for each finished season the tiles you
@@ -118,8 +119,9 @@
       identifier when you are signed in. It does not log your username, email or health data. These logs, and the
       hosting provider’s own connection logs (which can include your IP address), are kept by our hosting provider for
       up to 30 days, then deleted. We use them to fix problems and investigate abuse.</li>
-    <li>The App contains no advertising, analytics or crash-reporting library. If you chose to share diagnostics with
-      Apple or Google on your device, they may share anonymous crash reports with us.</li>
+    <li>The App contains no advertising library, and none that we use for statistics or crash reports. On Android, the
+      company that provides the map receives some technical data from your phone (section 5.3). If you chose to share
+      diagnostics with Apple or Google on your device, they may share anonymous crash reports with us.</li>
   </ul>
 
   <h3>2.9 Go for a walk</h3>
@@ -184,8 +186,9 @@
       at any time by turning data sharing off in the App’s settings or removing the Health permission; this does not
       affect what was processed before.</li>
     <li><strong>Consent (Art. 6(1)(a)):</strong> for background location, motion activity and push notifications,
-      which you allow in your phone’s permission dialogs and can turn off there at any time; and for letting the AI
-      pick your walk stops, which you can turn off in the App’s settings at any time.</li>
+      which you allow in your phone’s permission dialogs and can turn off there at any time; for letting the AI
+      pick your walk stops, which you can turn off in the App’s settings at any time; and for sending usage data to
+      Mapbox, which is off until you turn it on (section 5.2).</li>
     <li><strong>Legitimate interests (Art. 6(1)(f)):</strong> to secure the App, keep the competition fair (for example
       the step and map plausibility checks), prevent and look into fraud and abuse (including keeping AI walk requests
       and reports for 90 days), improve the walks, keep server logs, and fix problems. You can object
@@ -234,6 +237,9 @@
       groups’ totals.</li>
     <li><strong>AI picks my walk stops:</strong> the App asks before it uses AI for the first time. You can turn it off
       in the App’s settings at any time; walks are then picked without AI.</li>
+    <li><strong>Mapbox usage data (Android):</strong> Mapbox, which provides the map, can use data from your phone to
+      improve its maps. The App turns this off the first time it runs. You can turn it on or off with the “Mapbox
+      Telemetry” switch, behind the small “i” at the bottom of the map. Section 5.3 says what it sends.</li>
     <li><strong>Data sharing:</strong> you can turn data sharing off in the App’s settings. Other players then see
       you as “Private player” everywhere: your numbers still count on leaderboards under that name so totals add up,
       but you can’t be crowned King or Fatboy, you leave group rankings, and nobody can open your step history.
@@ -245,8 +251,10 @@
   <h3>5.3 Service providers</h3>
   <p>We use third-party providers who process data on our behalf to run the App:</p>
   <ul>
-    <li><strong>Google</strong>: sign-in, Google Maps (Android), and push notifications (Firebase Cloud Messaging);</li>
+    <li><strong>Google</strong>: sign-in, push notifications (Firebase Cloud Messaging), and Google Maps in older
+      versions of the Android App;</li>
     <li><strong>Apple</strong>: sign-in, Apple Maps/MapKit (iOS), and push notifications (APNs);</li>
+    <li><strong>Mapbox, Inc.</strong> (Washington, DC, United States): the map in the Android App, as described below;</li>
     <li><strong>Our hosting provider</strong> (currently Render Services, Inc., United States), which runs our server
       and database and keeps the server logs described in section 2.8;</li>
     <li><strong>Anthropic</strong> (Anthropic Ireland, Limited), only if you let the AI pick your walk stops: it
@@ -256,9 +264,16 @@
     <li><strong>HeiGIT gGmbH</strong> (Heidelberg, Germany), which runs openrouteservice, for walking distances: it
       receives the center of the start square and the places around it, with no name, account or identifier.</li>
   </ul>
-  <p>When the App shows a map, your phone loads the map from Apple (iOS) or Google (Android), which then see your IP
-  address and the area on screen under their own privacy policies. We never send them your explored squares or
-  tiles.</p>
+  <p><strong>The map.</strong> When the App shows a map, your phone loads it from Apple (iOS), from Mapbox (Android), or
+  from Google (older versions of the Android App). That company sees your IP address and the area on screen, which is
+  often where you are. A map request never carries your name, your account, your explored squares or your tiles. Apple
+  and Google handle what they receive under their own privacy policies.</p>
+  <p><strong>Mapbox</strong> also receives your phone’s model and system version, and random numbers that stand for your
+  copy of the App. It uses all this to show the map, to count users and bill us, and to keep its service safe and
+  improve it. It deletes your IP address after 30 days.</p>
+  <p>If you turn on Mapbox usage data (section 5.2), Mapbox can also receive your location and how you use the map, with
+  a random number that changes every day. It uses them to improve its maps, under its own
+  <a href="https://www.mapbox.com/legal/privacy">privacy policy</a>.</p>
   <p>Landmarks come from Wikidata, places for walks from OpenStreetMap, and cities from GeoNames. We download them
   area by area; no data about you is sent to any of the three.</p>
 
@@ -266,9 +281,9 @@
   <p>We may disclose data if required by law, court order, or to protect rights and safety.</p>
 
   <h2>6) International data transfers</h2>
-  <p>Our server and database are hosted by Render in the United States, and Apple and Google are US companies, so your
-  data is transferred outside the EEA/UK. Render, Apple and Google are certified under the EU-U.S. Data Privacy
-  Framework, which the European Commission found to give adequate protection (decision of 10 July 2023), and their
+  <p>Our server and database are hosted by Render in the United States, and Apple, Google and Mapbox are US companies, so
+  your data is transferred outside the EEA/UK. Render, Apple, Google and Mapbox are certified under the EU-U.S. Data
+  Privacy Framework, which the European Commission found to give adequate protection (decision of 10 July 2023), and their
   data processing terms also include the Commission’s Standard Contractual Clauses. You can check a company’s
   certification at <a href="https://www.dataprivacyframework.gov/list">dataprivacyframework.gov</a> and ask us for a
   copy of the safeguards.</p>
