@@ -137,8 +137,8 @@
       ton adresse IP), sont conservés par notre hébergeur jusqu'à 30 jours, puis supprimés. Nous nous en servons pour
       corriger des problèmes et enquêter sur les abus.</li>
     <li>L'App ne contient aucune bibliothèque de publicité, et aucune que nous utilisons pour des statistiques ou des
-      rapports de plantage. Sur Android, la société qui fournit la carte reçoit quelques données techniques de ton
-      téléphone (section 5.3). Si tu as choisi de partager des diagnostics avec Apple ou Google sur ton appareil, ils
+      rapports de plantage. La société qui fournit la carte reçoit quelques données techniques de ton téléphone
+      (section 5.3). Si tu as choisi de partager des diagnostics avec Apple ou Google sur ton appareil, ils
       peuvent nous transmettre des rapports de plantage anonymes.</li>
   </ul>
 
@@ -264,7 +264,7 @@
       comptent pas dans les totaux de tes groupes.</li>
     <li><strong>L'IA choisit mes étapes :</strong> l'App te demande avant d'utiliser l'IA pour la première fois. Tu peux
       désactiver ce réglage dans les réglages de l'App à tout moment ; les balades sont alors choisies sans IA.</li>
-    <li><strong>Données d'utilisation Mapbox (Android) :</strong> Mapbox, qui fournit la carte, peut utiliser des données
+    <li><strong>Données d'utilisation Mapbox :</strong> Mapbox, qui fournit la carte, peut utiliser des données
       de ton téléphone pour améliorer ses cartes. L'App désactive cela à son premier lancement. Tu peux l'activer ou le
       désactiver avec l'interrupteur « Télémétrie Mapbox », derrière le petit « i » en bas de la carte. La section 5.3 dit
       ce qui est envoyé.</li>
@@ -282,11 +282,11 @@
   <p>Nous faisons appel à des prestataires tiers qui traitent des données pour notre compte afin de faire fonctionner
   l'App :</p>
   <ul>
-    <li><strong>Google</strong> : connexion, notifications push (Firebase Cloud Messaging), et Google Maps dans les
-      anciennes versions de l'App Android ;</li>
-    <li><strong>Apple</strong> : connexion, Apple Maps/MapKit (iOS) et notifications push (APNs) ;</li>
-    <li><strong>Mapbox, Inc.</strong> (Washington, DC, États-Unis) : la carte dans l'App Android, comme décrit
-      plus bas ;</li>
+    <li><strong>Google</strong> : connexion, notifications push (Firebase Cloud Messaging), et la carte sur Android dans
+      les versions de l'App jusqu'à la 1.5.11 ;</li>
+    <li><strong>Apple</strong> : connexion, notifications push (APNs), et la carte sur iOS dans les versions de l'App
+      jusqu'à la 1.5.11 ;</li>
+    <li><strong>Mapbox, Inc.</strong> (Washington, DC, États-Unis) : la carte dans l'App, comme décrit plus bas ;</li>
     <li><strong>Notre hébergeur</strong> (actuellement Render Services, Inc., États-Unis), qui fait tourner notre serveur
       et notre base de données et conserve les journaux du serveur décrits dans la section 2.8 ;</li>
     <li><strong>Anthropic</strong> (Anthropic Ireland, Limited), seulement si tu laisses l'IA choisir les étapes de tes
@@ -296,9 +296,9 @@
     <li><strong>HeiGIT gGmbH</strong> (Heidelberg, Allemagne), qui exploite openrouteservice, pour les distances à pied,
       qui reçoit le centre du carré de départ et les lieux autour, sans nom, compte ni identifiant.</li>
   </ul>
-  <p><strong>La carte.</strong> Quand l'App affiche une carte, ton téléphone la charge depuis Apple (iOS), depuis Mapbox
-  (Android), ou depuis Google (anciennes versions de l'App Android). Cette société voit ton adresse IP et la partie de la
-  carte affichée à l'écran, qui est souvent l'endroit où tu es. Une demande de carte ne contient jamais ton nom, ton
+  <p><strong>La carte.</strong> Quand l'App affiche une carte, ton téléphone la charge depuis Mapbox. Jusqu'à la
+  version 1.5.11, il la charge depuis Apple (iOS) ou Google (Android). La société qui fournit la carte voit ton adresse IP
+  et la partie de la carte affichée à l'écran, qui est souvent l'endroit où tu es. Une demande de carte ne contient jamais ton nom, ton
   compte, tes carrés explorés ni tes zones. Apple et Google traitent ce qu'ils reçoivent selon leurs propres politiques de
   confidentialité.</p>
   <p><strong>Mapbox</strong> reçoit aussi le modèle de ton téléphone, la version de son système, et des nombres aléatoires
